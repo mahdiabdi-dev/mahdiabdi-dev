@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Mahdi 👋
 
-<!--
-**mahdiabdi-dev/mahdiabdi-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student and freelance developer, focused on **Python and automation**.
 
-Here are some ideas to get you started:
+## What I do
+- Write Python scripts that automate repetitive tasks
+- Build simple web pages
+- Learning Linux and software development step by step
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools I'm learning
+Python · Git · GitHub · Linux
+
+## Working with me
+- Clear communication and honest timelines
+- I agree on deliverables before starting any project
+
+## Contact
+- GitHub: [mahdiabdi-dev](https://github.com/mahdiabdi-dev)
